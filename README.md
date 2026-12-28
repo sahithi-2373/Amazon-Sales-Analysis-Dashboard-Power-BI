@@ -123,7 +123,7 @@ Inspired by real-world e-commerce analytics and BI reporting practices.
 
 ## 📫 Contact
 
-**Umang Garg**  
-📧 Email: umanggarg0210@gmail.com  
-🔗 LinkedIn: linkedin.com/in/umanggarg0210  
-🐙 GitHub: github.com/Umang0210
+**SAHITHI POLISHETTI**  
+📧 Email: polishettisahithi23@gmail.com 
+🔗 LinkedIn: https://www.linkedin.com/in/sahithipolisetti
+🐙 GitHub: https://github.com/sahithi-2373
